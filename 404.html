@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/smallpro-erp/favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <script>
+      (function(){
+        var B='/smallpro-erp';
+        var p=location.pathname;
+        if(p.indexOf(B)===0){ history.replaceState(history.state,'',(p.slice(B.length)||'/')+location.search+location.hash); }
+        ['pushState','replaceState'].forEach(function(m){
+          var o=history[m];
+          history[m]=function(s,t,u){ if(typeof u==='string'&&u.charAt(0)==='/'&&u.indexOf(B)!==0){u=B+u;} return o.call(history,s,t,u); };
+        });
+      })();
+    </script>
+    <title>Small Pro ERP</title>
+    <script type="module" crossorigin src="/smallpro-erp/assets/index-Cb_aYJly.js"></script>
+    <link rel="stylesheet" crossorigin href="/smallpro-erp/assets/index-BA15uVky.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
